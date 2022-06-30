@@ -49,9 +49,8 @@ more information: "?help"
 ```
 
 ### Examples
-<img src="./img/nextclass.jpg" alt="Next class" width="400"/>
-<img src="./img/notification.jpg" alt="Notification" width="400"/>
-
+![Notification](https://raw.githubusercontent.com/RomaricKc1/TimeTableRdr_bot/main/img/notification.jpg)
+![Nextclass](https://raw.githubusercontent.com/RomaricKc1/TimeTableRdr_bot/main/img/nextclass.jpg)
 
 
 ### Want to try it?
